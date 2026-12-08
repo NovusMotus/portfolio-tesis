@@ -1,0 +1,110 @@
+{
+  "thesis_id": "chiarezza",
+  "version_id": "2026-12-08-portfolio-r1",
+  "previous_version_id": "2026-11-07-editorial-r1",
+  "created_at": "2026-12-08T14:02:26+01:00",
+  "timezone": "Europe/Madrid",
+  "first_idea_evidence": {
+    "documentary_date_declared": "2026-05-30",
+    "basis": "Actualización declarada en el plan; no acredita la primera formulación de la idea."
+  },
+  "changes": [
+    {
+      "type": "added",
+      "description": "Añade el alcance elegido para la primera versión, la hipótesis de salida al mercado y la evaluación de finalidad, calificación y clase para evoluciones posteriores.",
+      "basis": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Actualiza la aportación personal del TL;DR y apunta los enlaces históricos a la edición anterior fijada.",
+      "basis": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Prepara la edición para revisión de visibilidad pública y conserva su procedencia sin incluir rutas de trabajo.",
+      "basis": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "contributions": [
+    {
+      "actor": "Javier",
+      "tool": "Chat del portfolio",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Experiencia de planta, decisiones de producto y criterios de diseño",
+      "evidence": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Redacción y comprobaciones de la edición local",
+      "evidence": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Python",
+      "tool_version": "3.12.14",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Composición reproducible y huellas SHA-256",
+      "evidence": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Revisor independiente de Codex",
+      "tool": "Agente de revisión de Codex",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-astra",
+      "model_status": "explicit_invocation",
+      "role": "Contraste de las incorporaciones, atribución, JSON Schema, huellas y conservación del cuerpo",
+      "evidence": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Cotejo y preparación de la edición para revisión pública",
+      "evidence": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/clinicos/chiarezza/TESIS-2026-11-07-editorial-r1.md",
+      "private": false,
+      "date_status": "Edición base del 7 de noviembre de 2026; copia local coincide con la huella del catálogo del visor."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/clinicos/chiarezza/TESIS.md",
+      "private": false,
+      "date_status": "Fecha de redacción declarada por la fuente: 2026-10-14; no demuestra fecha de inicio de la idea."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/README.md",
+      "private": false,
+      "date_status": "Estado documental observado al preparar esta edición; no se reconstruye aquí la primera publicación."
+    },
+    {
+      "reference": "https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf",
+      "private": false,
+      "date_status": "Guía MDCG de junio de 2025; consultada el 8 de diciembre de 2026, especialmente secciones 3, 4 y 8."
+    },
+    {
+      "reference": "REF-d904fb97-b34c-4310-be89-38415c6d7ce8 · fuente restringida; no verificable desde esta vista",
+      "date_status": "Aportación y comprobación documentadas en la edición de trabajo del 8 de diciembre de 2026.",
+      "private": true
+    }
+  ],
+  "content_file": "TESIS-2026-12-08-portfolio-r1.md",
+  "content_sha256": "94f2e31e7367934172fc0d12ae02c548390bcf8e48c247f40f5bc7df6893eba4",
+  "approval_status": "review_pending",
+  "approval_status_scope": "Estado de preparación. La autorización del lote se registra por separado antes de publicarlo.",
+  "previous_version_sha256": "e8a92dc7e3a2d5d940d11cc182968584c0fbba11b2c8e59dc0f074fb91f84324",
+  "previous_version_record_sha256": "83ce1c688d4dc4afd74116ce394039a4908865fd1e724beece7d60f9b4b7e57c",
+  "previous_version_record_url": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/clinicos/chiarezza/VERSION-2026-11-07-editorial-r1.json"
+}

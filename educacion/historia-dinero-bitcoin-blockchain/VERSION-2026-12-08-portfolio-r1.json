@@ -1,0 +1,102 @@
+{
+  "thesis_id": "charla-dinero-bitcoin-confianza",
+  "version_id": "2026-12-08-portfolio-r1",
+  "previous_version_id": null,
+  "created_at": "2026-12-08T14:02:26+01:00",
+  "timezone": "Europe/Madrid",
+  "first_idea_evidence": {
+    "documentary_date_declared": "2026-11-05",
+    "basis": "Decisión fechada sobre el cuestionario. No fija la fecha de concepción."
+  },
+  "changes": [
+    {
+      "type": "added",
+      "description": "Primera ficha local fechada para el diseño de la sesión, el cuestionario, el respaldo y una posible evaluación de aprendizaje.",
+      "basis": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Explicita en título, resumen y desarrollo la evolución histórica del dinero y el funcionamiento técnico de Bitcoin y la blockchain.",
+      "basis": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Prepara la edición para revisión de visibilidad pública y conserva su procedencia sin incluir rutas de trabajo.",
+      "basis": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "contributions": [
+    {
+      "actor": "Javier",
+      "tool": "Guion y documentación de la charla",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Definición del alcance histórico y tecnológico de la charla, y decisión de usar un sondeo voluntario al inicio",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Autoría de herramientas en la preparación histórica",
+      "tool": "HTML, CSS, JavaScript, WebGL2 y Python según la documentación",
+      "provider": null,
+      "model": null,
+      "model_status": "not_confirmed",
+      "role": "Preparación del material y generación del respaldo; modelo histórico sin verificar",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Clasificación local y redacción de la primera ficha",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Python 3.12.14 con pypdf y Poppler pdftoppm",
+      "tool_version": "6.10.0 (pypdf)",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Comprobación de estructura PDF y render de la diapositiva metodológica",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Revisor independiente de Codex",
+      "tool": "Agente de revisión de Codex",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-astra",
+      "model_status": "explicit_invocation",
+      "role": "Cotejo documental, clasificación, esquema, huellas y corrección de alcance",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Cotejo y preparación de la edición para revisión pública",
+      "evidence": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "REF-7ecc13db-9227-40e6-a899-63ddf0414f53 · fuente restringida; no verificable desde esta vista",
+      "date_status": "Aportación y comprobación documentadas en la edición de trabajo del 8 de diciembre de 2026.",
+      "private": true
+    }
+  ],
+  "content_file": "TESIS-2026-12-08-portfolio-r1.md",
+  "content_sha256": "7985907d793ed309c73a8c0ca2c32f9a09365f96edb4d94af958faac447772e6",
+  "approval_status": "review_pending",
+  "approval_status_scope": "Estado de preparación. La autorización del lote se registra por separado antes de publicarlo.",
+  "visual": {
+    "file": "proyecto.png",
+    "sha256": "75e463c323ca2700f856b2d8db5eed956f1caaed921b4b31b18635bf43ebdd66",
+    "source_page": 4,
+    "format": "Diapositiva metodológica renderizada como PNG"
+  }
+}

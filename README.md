@@ -138,3 +138,7 @@ Los 82 enlaces de este índice abren versiones Markdown fechadas que corrigen la
 Actualización administrativa del 01-11-2026: estado de publicación y referencias. Se conserva el [lote inicial exacto](https://github.com/NovusMotus/portfolio-tesis/tree/edb493379be63d2e767572cb491efd8ed1e50119) y las versiones históricas. `LOTE_ORIGEN.json` describe ese primer lote; los cambios posteriores permanecen en Git. Las tesis individuales no se han reescrito.
 
 Preparación asistida por Codex / OpenAI `gpt-6.1-sol` (turn_context 2026-10-31T22:40:31.050Z).
+
+## Ediciones del 8 de diciembre de 2026
+
+[Consultar las cinco fichas de diciembre](EDICIONES_2026-12-08-portfolio-r1.md). El PDF y los 82 resúmenes visuales conservan la edición anterior.

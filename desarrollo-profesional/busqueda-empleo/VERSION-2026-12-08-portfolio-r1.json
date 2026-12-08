@@ -1,0 +1,93 @@
+{
+  "thesis_id": "busqueda-empleo",
+  "version_id": "2026-12-08-portfolio-r1",
+  "previous_version_id": "2026-11-07-editorial-r1",
+  "created_at": "2026-12-08T14:02:26+01:00",
+  "timezone": "Europe/Madrid",
+  "first_idea_evidence": null,
+  "changes": [
+    {
+      "type": "added",
+      "description": "Documenta el filtro de repetidos, el guardado y la diferencia entre procesamiento parcial y revisión completa.",
+      "basis": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Actualiza la evidencia del TL;DR y fija los enlaces históricos de la cabecera.",
+      "basis": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Prepara la edición para revisión de visibilidad pública y conserva su procedencia sin incluir rutas de trabajo.",
+      "basis": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "contributions": [
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Cotejo local, redacción y prueba sintética",
+      "evidence": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Python",
+      "tool_version": "3.12.14",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Ejecución aislada de dos procesadores locales con datos ficticios",
+      "evidence": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Revisor independiente de Codex",
+      "tool": "Agente de revisión de Codex",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-astra",
+      "model_status": "explicit_invocation",
+      "role": "Cotejo de clasificación, resultados, esquema y huellas",
+      "evidence": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Cotejo y preparación de la edición para revisión pública",
+      "evidence": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/desarrollo-profesional/busqueda-empleo/TESIS-2026-11-07-editorial-r1.md",
+      "private": false,
+      "date_status": "7 de noviembre de 2026. Coincide con la huella registrada de esa edición."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/desarrollo-profesional/busqueda-empleo/TESIS.md",
+      "private": false,
+      "date_status": "Fecha de redacción declarada por la fuente: 2026-10-14; no demuestra fecha de inicio de la idea."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/README.md",
+      "private": false,
+      "date_status": "Estado documental observado al preparar esta edición; no se reconstruye aquí la primera publicación."
+    },
+    {
+      "reference": "REF-db05e514-da78-45d2-968e-f6e580c0cca5 · fuente restringida; no verificable desde esta vista",
+      "date_status": "Aportación y comprobación documentadas en la edición de trabajo del 8 de diciembre de 2026.",
+      "private": true
+    }
+  ],
+  "content_file": "TESIS-2026-12-08-portfolio-r1.md",
+  "content_sha256": "760dde3ae6b5a63317457dc3200ee48af398df78ad93c3338e6f06df60aed4ec",
+  "approval_status": "review_pending",
+  "approval_status_scope": "Estado de preparación. La autorización del lote se registra por separado antes de publicarlo.",
+  "previous_version_sha256": "73797413c9795323440dbd2e49ed01066383005fedfc06e861c0dfc7cfb92b1f",
+  "previous_version_record_sha256": "693271f3a5d59ed4263c22ef540da4d159dc910430c2e6ee96e4c5dfa27cb677",
+  "previous_version_record_url": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/desarrollo-profesional/busqueda-empleo/VERSION-2026-11-07-editorial-r1.json"
+}

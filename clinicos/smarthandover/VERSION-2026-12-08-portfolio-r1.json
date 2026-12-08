@@ -1,0 +1,105 @@
+{
+  "thesis_id": "smarthandover",
+  "version_id": "2026-12-08-portfolio-r1",
+  "previous_version_id": "2026-11-07-editorial-r1",
+  "created_at": "2026-12-08T14:02:26+01:00",
+  "timezone": "Europe/Madrid",
+  "first_idea_evidence": {
+    "documentary_date_declared": "2025-12-28",
+    "basis": "Inicio declarado: noviembre2025 según Javier14Oct2026. La referencia documental28Dic2025 conserva su sentido de fecha declarada de finalización del MVP."
+  },
+  "changes": [
+    {
+      "type": "added",
+      "description": "Añade la explicación fechada de la reducción de alcance, la propuesta de adopción parcial a partir del relevo oral y los criterios para evaluar el flujo de uso.",
+      "basis": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Actualiza la aportación personal del TL;DR y apunta los enlaces históricos a la edición anterior fijada.",
+      "basis": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "type": "corrected",
+      "description": "Prepara la edición para revisión de visibilidad pública y conserva su procedencia sin incluir rutas de trabajo.",
+      "basis": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "contributions": [
+    {
+      "actor": "Javier",
+      "tool": "Chat del portfolio",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Experiencia de planta, decisiones de producto y criterios de diseño",
+      "evidence": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Redacción y comprobaciones de la edición local",
+      "evidence": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Python",
+      "tool_version": "3.12.14",
+      "provider": null,
+      "model": null,
+      "model_status": "not_applicable",
+      "role": "Composición reproducible y huellas SHA-256",
+      "evidence": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Revisor independiente de Codex",
+      "tool": "Agente de revisión de Codex",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-astra",
+      "model_status": "explicit_invocation",
+      "role": "Contraste de las incorporaciones, atribución, JSON Schema, huellas y conservación del cuerpo",
+      "evidence": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    },
+    {
+      "actor": "Codex",
+      "tool": "Codex desktop",
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "model_status": "verified_runtime_metadata",
+      "role": "Cotejo y preparación de la edición para revisión pública",
+      "evidence": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/clinicos/smarthandover/TESIS-2026-11-07-editorial-r1.md",
+      "private": false,
+      "date_status": "Edición base del 7 de noviembre de 2026; copia local coincide con la huella del catálogo del visor."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/clinicos/smarthandover/TESIS.md",
+      "private": false,
+      "date_status": "Fecha de redacción declarada por la fuente: 2026-10-14; no demuestra fecha de inicio de la idea."
+    },
+    {
+      "reference": "https://github.com/NovusMotus/portfolio-tesis/blob/2cd2acbd44ae01f98481e383af2368bce2973b43/README.md",
+      "private": false,
+      "date_status": "Estado documental observado al preparar esta edición; no se reconstruye aquí la primera publicación."
+    },
+    {
+      "reference": "REF-a6ac9eff-e73a-4d0c-81e0-81f131fdface · fuente restringida; no verificable desde esta vista",
+      "date_status": "Aportación y comprobación documentadas en la edición de trabajo del 8 de diciembre de 2026.",
+      "private": true
+    }
+  ],
+  "content_file": "TESIS-2026-12-08-portfolio-r1.md",
+  "content_sha256": "6b5f5419a6e1cf419eb0635676455bba58f9974cc23ecdd5ceaad5c634b69a32",
+  "approval_status": "review_pending",
+  "approval_status_scope": "Estado de preparación. La autorización del lote se registra por separado antes de publicarlo.",
+  "previous_version_sha256": "af7969ecb30943e3b3d06691f308e4bfad20680536c5384ed89e5c2aa5c29052",
+  "previous_version_record_sha256": "a373a3ed0cfdb42b092bdac48dde234c9c4c5126bccb697d8650e7e2a23c5524",
+  "previous_version_record_url": "https://github.com/NovusMotus/portfolio-tesis/blob/a7531c50e14b1073581dfb111c2a9c123f0f90d9/clinicos/smarthandover/VERSION-2026-11-07-editorial-r1.json"
+}
